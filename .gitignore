@@ -1,0 +1,6 @@
+output/
+__pycache__/
+*.npy
+.venv/
+desktop.ini
+~$*.xlsx

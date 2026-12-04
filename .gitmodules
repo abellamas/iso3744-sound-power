@@ -1,0 +1,3 @@
+[submodule "src/filterbank"]
+	path = src/filterbank
+	url = https://github.com/abellamas/filterbank.git
