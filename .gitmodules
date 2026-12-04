@@ -1,3 +1,6 @@
 [submodule "src/filterbank"]
 	path = src/filterbank
 	url = https://github.com/abellamas/filterbank.git
+[submodule "src/leer_sonometro_svan_py"]
+	path = src/leer_sonometro_svan_py
+	url = https://github.com/abellamas/leer_sonometro_svan_py.git
